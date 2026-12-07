@@ -1,0 +1,77 @@
+import type { ReactNode } from 'react'
+import { Reveal } from './Reveal'
+
+type Tone = 'dark' | 'light'
+
+interface SectionHeadingProps {
+  eyebrow: string
+  title: ReactNode
+  description?: ReactNode
+  align?: 'left' | 'center'
+  tone?: Tone
+  className?: string
+}
+
+export function Eyebrow({ children, tone = 'dark' }: { children: ReactNode; tone?: Tone }) {
+  return (
+    <span
+      className={`inline-flex items-center gap-2 rounded-full px-3 py-1 font-display text-[0.72rem] font-semibold tracking-[0.14em] uppercase ${
+        tone === 'dark' ? 'bg-mint/10 text-mint-soft ring-1 ring-mint/20' : 'bg-blue-50 text-blue-700 ring-1 ring-blue-600/15'
+      }`}
+    >
+      <span className={`h-1.5 w-1.5 rounded-full ${tone === 'dark' ? 'bg-mint' : 'bg-blue-500'}`} />
+      {children}
+    </span>
+  )
+}
+
+/** Editorial serif accent used inside headlines. */
+export function Accent({ children, tone = 'dark' }: { children: ReactNode; tone?: Tone }) {
+  return (
+    <span
+      className={`font-serif text-[1.1em] font-normal italic tracking-[-0.005em] ${
+        tone === 'dark' ? 'text-mint-soft' : 'text-blue-600'
+      }`}
+    >
+      {children}
+    </span>
+  )
+}
+
+export function SectionHeading({
+  eyebrow,
+  title,
+  description,
+  align = 'left',
+  tone = 'dark',
+  className = '',
+}: SectionHeadingProps) {
+  const center = align === 'center'
+  return (
+    <div className={`${center ? 'mx-auto text-center' : ''} max-w-3xl ${className}`}>
+      <Reveal>
+        <Eyebrow tone={tone}>{eyebrow}</Eyebrow>
+      </Reveal>
+      <Reveal delay={0.05}>
+        <h2
+          className={`mt-5 text-[clamp(2rem,4.2vw,3.35rem)] leading-[1.1] font-extrabold tracking-[-0.03em] text-balance ${
+            tone === 'dark' ? 'text-white' : 'text-ink'
+          }`}
+        >
+          {title}
+        </h2>
+      </Reveal>
+      {description && (
+        <Reveal delay={0.1}>
+          <p
+            className={`mt-5 max-w-2xl text-[1.125rem] leading-[1.7] text-pretty ${center ? 'mx-auto' : ''} ${
+              tone === 'dark' ? 'text-muted' : 'text-slate-600'
+            }`}
+          >
+            {description}
+          </p>
+        </Reveal>
+      )}
+    </div>
+  )
+}
