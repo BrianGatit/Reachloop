@@ -4,7 +4,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { FormEvent, ReactNode } from 'react'
 import { EarlyAccessContext } from '../hooks/useEarlyAccess'
 import type { AccessIntent } from '../hooks/useEarlyAccess'
-import { LogoMark } from './ui/Logo'
 
 const copy: Record<AccessIntent['kind'], { title: string; body: string; cta: string; done: string }> = {
   start: {
@@ -122,8 +121,7 @@ export function EarlyAccessProvider({ children }: { children: ReactNode }) {
 
               {!submitted ? (
                 <form onSubmit={onSubmit} className="relative">
-                  <LogoMark className="h-10 w-10" />
-                  <h2 id="ea-title" className="mt-5 text-2xl font-semibold tracking-[-0.03em]">
+                  <h2 id="ea-title" className="text-2xl font-semibold tracking-[-0.03em]">
                     {c.title}
                   </h2>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{c.body}</p>
@@ -176,7 +174,7 @@ export function EarlyAccessProvider({ children }: { children: ReactNode }) {
                   >
                     <CheckCircle2 className="h-7 w-7 text-mint" />
                   </motion.div>
-                  <h2 id="ea-title" className="mt-5 text-2xl font-semibold tracking-[-0.03em]">
+                  <h2 id="ea-title" className="text-2xl font-semibold tracking-[-0.03em]">
                     Thanks, request noted (preview)
                   </h2>
                   <p className="mx-auto mt-3 max-w-xs text-sm leading-relaxed text-muted">

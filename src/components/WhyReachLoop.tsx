@@ -1,7 +1,6 @@
 import { ArrowRight, Check, X } from 'lucide-react'
 import { comparisons } from '../data/content'
 import { useEarlyAccess } from '../hooks/useEarlyAccess'
-import { LogoMark } from './ui/Logo'
 import { Reveal } from './ui/Reveal'
 import { SectionCTA } from './ui/SectionCTA'
 import { Accent, SectionHeading } from './ui/SectionHeading'
@@ -27,7 +26,7 @@ export function WhyReachLoop() {
               <div className="border-b border-ink/[0.07] px-6 py-5 text-sm font-semibold text-slate-500">The manual way</div>
               <div className="hidden border-b border-ink/[0.07] md:block" />
               <div className="flex items-center gap-3 border-b border-white/[0.06] bg-navy-3 px-6 py-5 text-sm font-semibold text-white">
-                <LogoMark className="h-7 w-7" /> With ReachLoop
+                With ReachLoop
               </div>
 
               {comparisons.map((row) => (

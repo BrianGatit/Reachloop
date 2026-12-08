@@ -2,7 +2,6 @@ import { ArrowRight, MessageCircle } from 'lucide-react'
 import { useEarlyAccess } from '../hooks/useEarlyAccess'
 import { Button } from './ui/Button'
 import { solidHue } from './ui/hues'
-import { LogoMark } from './ui/Logo'
 import { Reveal } from './ui/Reveal'
 import { Accent } from './ui/SectionHeading'
 
@@ -47,11 +46,8 @@ export function FinalCTA() {
           </div>
 
           <div className="relative mx-auto max-w-3xl text-center">
-            <Reveal>
-              <LogoMark className="mx-auto h-14 w-14 drop-shadow-[0_0_30px_rgba(52,211,153,0.5)]" />
-            </Reveal>
             <Reveal delay={0.05}>
-              <h2 id="cta-title" className="mt-8 text-[clamp(2.4rem,6vw,4.6rem)] leading-[1.06] font-extrabold tracking-[-0.035em] text-balance">
+              <h2 id="cta-title" className="text-[clamp(2.4rem,6vw,4.6rem)] leading-[1.06] font-extrabold tracking-[-0.035em] text-balance">
                 Every Opportunity Deserves a <Accent>Follow-Up.</Accent>
               </h2>
             </Reveal>

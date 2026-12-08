@@ -22,7 +22,6 @@ import { onShowcaseTab } from '../hooks/useShowcaseTab'
 import type { ShowcaseTab } from '../hooks/useShowcaseTab'
 import { Avatar } from './ui/Avatar'
 import { Counter } from './ui/Counter'
-import { LogoMark } from './ui/Logo'
 import { Reveal } from './ui/Reveal'
 import { SectionCTA } from './ui/SectionCTA'
 import { Accent, SectionHeading } from './ui/SectionHeading'
@@ -153,7 +152,6 @@ function Frame({ active, children }: { active: ShowcaseTab; children: ReactNode 
       <div className="flex">
         <nav className="hidden w-[188px] shrink-0 border-r border-white/[0.06] bg-ink/30 p-3 lg:block" aria-hidden="true">
           <div className="flex items-center gap-2 px-2 pb-3">
-            <LogoMark className="h-5 w-5" />
             <span className="text-[0.72rem] font-semibold">Amina’s Closet</span>
           </div>
           {tabs.map(({ key, short, icon: Icon }) => (
