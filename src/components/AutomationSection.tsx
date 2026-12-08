@@ -81,7 +81,7 @@ export function AutomationSection() {
               <ol className="relative">
                 <span className="absolute top-5 bottom-5 left-[20px] w-px bg-white/10" aria-hidden="true">
                   <motion.span
-                    className="absolute inset-x-0 top-0 bg-mint shadow-[0_0_10px_rgba(59,130,246,0.9)]"
+                    className="absolute inset-x-0 top-0 bg-mint shadow-[0_0_10px_rgba(52,211,153,0.9)]"
                     animate={{ height: `${(active / (workflow.length - 1)) * 100}%` }}
                     transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                   />
@@ -107,8 +107,8 @@ export function AutomationSection() {
                           className={`relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${
                             isActive
                               ? isHuman
-                                ? 'border-amber bg-amber text-white shadow-[0_0_20px_rgba(251,191,36,0.5)]'
-                                : 'border-mint bg-mint text-white shadow-[0_0_20px_rgba(59,130,246,0.6)]'
+                                ? 'border-amber bg-amber text-ink shadow-[0_0_20px_rgba(251,191,36,0.5)]'
+                                : 'border-mint bg-mint text-ink shadow-[0_0_20px_rgba(52,211,153,0.6)]'
                               : done
                                 ? 'border-mint/50 bg-navy text-mint'
                                 : 'border-white/15 bg-navy text-muted'
@@ -148,7 +148,7 @@ export function AutomationSection() {
                     <p className="mt-3 text-[0.95rem] leading-relaxed text-white/75">{step.detail}</p>
                     {step.actor === 'human' && (
                       <div className="mt-auto flex gap-2 pt-5">
-                        <span className="rounded-full bg-mint px-3 py-1.5 text-xs font-medium text-white">Approve</span>
+                        <span className="rounded-full bg-mint px-3 py-1.5 text-xs font-medium text-ink">Approve</span>
                         <span className="rounded-full border border-white/15 px-3 py-1.5 text-xs text-white/80">Edit</span>
                       </div>
                     )}

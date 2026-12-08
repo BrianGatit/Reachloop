@@ -13,8 +13,8 @@ export function LogoMark({ className = 'h-8 w-8' }: { className?: string }) {
     <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
       <defs>
         <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#3B82F6" />
-          <stop offset="1" stopColor="#3B82F6" />
+          <stop offset="0" stopColor="#34D399" />
+          <stop offset="1" stopColor="#34D399" />
         </linearGradient>
       </defs>
       <rect width="32" height="32" rx="9" fill={`url(#${id})`} />
@@ -30,7 +30,7 @@ export function Logo({ className = '', withWordmark = true, tone = 'dark' }: Log
       <LogoMark />
       {withWordmark && (
         <span className={`text-[1.15rem] font-semibold tracking-[-0.02em] transition-colors ${tone === 'light' ? 'text-ink' : 'text-white'}`}>
-          Reach<span className={tone === 'light' ? 'text-blue-600' : 'text-mint'}>Loop</span>
+          Reach<span className={tone === 'light' ? 'text-emerald-600' : 'text-mint'}>Loop</span>
         </span>
       )}
     </span>

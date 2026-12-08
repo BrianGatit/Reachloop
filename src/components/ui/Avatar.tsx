@@ -18,7 +18,7 @@ export function Avatar({ initials, hue = 'from-emerald-300 to-teal-500', size = 
   return (
     <span
       aria-hidden="true"
-      className={`inline-flex shrink-0 items-center justify-center rounded-full font-semibold text-ink ${solidHue[hue] ?? 'bg-blue-300'} ${sizes[size]} ${className}`}
+      className={`inline-flex shrink-0 items-center justify-center rounded-full font-semibold text-ink ${solidHue[hue] ?? 'bg-emerald-300'} ${sizes[size]} ${className}`}
     >
       {initials}
     </span>

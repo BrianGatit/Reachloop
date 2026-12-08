@@ -57,7 +57,7 @@ function SmallCard({ icon: Icon, title, example }: (typeof others)[number]) {
       whileHover={{ y: -4 }}
       className="spotlight surface-light group flex h-full flex-col rounded-3xl p-5 transition-shadow hover:shadow-[0_24px_50px_-24px_rgba(15,23,42,0.35)]"
     >
-      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-ink text-mint transition-colors group-hover:bg-mint group-hover:text-white">
+      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-ink text-mint transition-colors group-hover:bg-mint group-hover:text-ink">
         <Icon className="h-5 w-5" />
       </span>
       <h3 className="mt-4 flex-1 text-lg font-bold tracking-[-0.02em] text-ink">{title}</h3>
@@ -87,7 +87,7 @@ function BoutiqueCard() {
       onMouseMove={onMove}
       className="spotlight ring-gradient relative flex h-full flex-col overflow-hidden rounded-3xl bg-navy-2 p-6 text-white sm:p-8"
     >
-      <span className="w-fit rounded-full bg-mint px-2.5 py-1 font-mono text-[0.62rem] font-semibold tracking-[0.14em] text-white uppercase">
+      <span className="w-fit rounded-full bg-mint px-2.5 py-1 font-mono text-[0.62rem] font-semibold tracking-[0.14em] text-ink uppercase">
         Primary focus
       </span>
       <h3 className="mt-5 text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">

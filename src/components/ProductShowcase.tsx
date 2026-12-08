@@ -403,7 +403,7 @@ function FollowupsPanel() {
                       setEditing(false)
                       setDone((d) => ({ ...d, [selected]: true }))
                     }}
-                    className="inline-flex items-center gap-1.5 rounded-full bg-mint px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-600"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-mint px-4 py-2 text-sm font-medium text-ink transition hover:bg-mint-soft"
                   >
                     <Check className="h-4 w-4" /> Mark as followed up
                   </button>
@@ -483,7 +483,7 @@ function WhatsAppPanel() {
           <button
             onClick={() => setSent((v) => !v)}
             className={`mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium transition ${
-              sent ? 'border border-mint/40 text-mint hover:bg-mint/10' : 'bg-mint text-white hover:bg-blue-600'
+              sent ? 'border border-mint/40 text-mint hover:bg-mint/10' : 'bg-mint text-ink hover:bg-mint-soft'
             }`}
           >
             {sent ? (

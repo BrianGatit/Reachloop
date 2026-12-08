@@ -90,7 +90,7 @@ function FeatureCard({
         }`}
       >
         <div className="flex items-center gap-3">
-          <span className={`flex h-9 w-9 items-center justify-center rounded-xl ${accent ? 'bg-mint text-white' : 'bg-white/[0.06] text-mint'}`}>
+          <span className={`flex h-9 w-9 items-center justify-center rounded-xl ${accent ? 'bg-mint text-ink' : 'bg-white/[0.06] text-mint'}`}>
             {icon}
           </span>
           <div>
@@ -160,7 +160,7 @@ function ConvertVisual() {
           <Sparkles className="h-3 w-3" /> Suggested message
         </p>
         <p className="mt-1.5 text-[0.75rem] leading-relaxed text-white/85">“Hi Kevin! The sneakers in size 43 are back. Keep a pair for you?”</p>
-        <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-mint px-2.5 py-1 text-[0.64rem] font-medium text-white">
+        <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-mint px-2.5 py-1 text-[0.64rem] font-medium text-ink">
           <Send className="h-3 w-3" /> Approve
         </span>
       </div>

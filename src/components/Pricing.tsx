@@ -40,7 +40,7 @@ export function Pricing() {
                   }`}
                 >
                   {rec && (
-                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-mint px-3 py-1 font-mono text-[0.62rem] font-semibold tracking-[0.16em] whitespace-nowrap text-white uppercase">
+                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-mint px-3 py-1 font-mono text-[0.62rem] font-semibold tracking-[0.16em] whitespace-nowrap text-ink uppercase">
                       Recommended
                     </span>
                   )}
@@ -56,7 +56,7 @@ export function Pricing() {
                     onClick={() => open({ kind: 'start', plan: p.name })}
                     className={`group mt-6 inline-flex h-12 items-center justify-center gap-2 rounded-full font-medium transition duration-300 ${
                       rec
-                        ? 'bg-mint text-white shadow-[0_10px_30px_-10px_rgba(59,130,246,0.8)] hover:bg-blue-600'
+                        ? 'bg-mint text-ink shadow-[0_10px_30px_-10px_rgba(52,211,153,0.8)] hover:bg-mint-soft'
                         : 'bg-ink text-white hover:bg-navy-3'
                     }`}
                   >
@@ -67,7 +67,7 @@ export function Pricing() {
                   <ul className={`mt-7 space-y-3 border-t pt-7 ${rec ? 'border-white/[0.1]' : 'border-slate-200'}`}>
                     {p.features.map((f) => (
                       <li key={f} className={`flex items-start gap-3 text-[0.95rem] ${rec ? 'text-white/85' : 'text-slate-700'}`}>
-                        <span className={`mt-0.5 flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-full ${rec ? 'bg-mint text-white' : 'bg-blue-100 text-blue-700'}`}>
+                        <span className={`mt-0.5 flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-full ${rec ? 'bg-mint text-ink' : 'bg-emerald-100 text-emerald-700'}`}>
                           <Check className="h-3 w-3" strokeWidth={3} />
                         </span>
                         {f}

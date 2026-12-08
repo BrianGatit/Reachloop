@@ -16,10 +16,10 @@ export function Eyebrow({ children, tone = 'dark' }: { children: ReactNode; tone
   return (
     <span
       className={`inline-flex items-center gap-2 rounded-full px-3 py-1 font-display text-[0.72rem] font-semibold tracking-[0.14em] uppercase ${
-        tone === 'dark' ? 'bg-mint/10 text-mint-soft ring-1 ring-mint/20' : 'bg-blue-50 text-blue-700 ring-1 ring-blue-600/15'
+        tone === 'dark' ? 'bg-mint/10 text-mint-soft ring-1 ring-mint/20' : 'bg-emerald-50 text-emerald-700 ring-1 ring-emerald-600/15'
       }`}
     >
-      <span className={`h-1.5 w-1.5 rounded-full ${tone === 'dark' ? 'bg-mint' : 'bg-blue-500'}`} />
+      <span className={`h-1.5 w-1.5 rounded-full ${tone === 'dark' ? 'bg-mint' : 'bg-emerald-500'}`} />
       {children}
     </span>
   )
@@ -30,7 +30,7 @@ export function Accent({ children, tone = 'dark' }: { children: ReactNode; tone?
   return (
     <span
       className={`font-serif text-[1.1em] font-normal italic tracking-[-0.005em] ${
-        tone === 'dark' ? 'text-mint-soft' : 'text-blue-600'
+        tone === 'dark' ? 'text-mint-soft' : 'text-emerald-600'
       }`}
     >
       {children}

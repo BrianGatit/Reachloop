@@ -6,9 +6,9 @@
   --color-navy: #101827;
   --color-navy-2: #151f33;
   --color-navy-3: #1c2840;
-  --color-mint: #3b82f6;
-  --color-mint-soft: #93c5fd;
-  --color-mint-deep: #1d4ed8;
+  --color-mint: #34d399;
+  --color-mint-soft: #a7f3d0;
+  --color-mint-deep: #059669;
   --color-muted: #94a3b8;
   --color-amber: #fbbf24;
   --color-rose: #fb7185;
@@ -22,7 +22,7 @@
   --shadow-card: 0 1px 0 0 rgb(255 255 255 / 0.04) inset, 0 20px 50px -20px rgb(0 0 0 / 0.6);
   --shadow-float: 0 1px 0 0 rgb(255 255 255 / 0.06) inset, 0 30px 60px -15px rgb(0 0 0 / 0.75),
     0 0 0 1px rgb(148 163 184 / 0.1);
-  --shadow-glow: 0 0 0 1px rgb(59 130 246 / 0.35), 0 10px 40px -10px rgb(59 130 246 / 0.55);
+  --shadow-glow: 0 0 0 1px rgb(52 211 153 / 0.35), 0 10px 40px -10px rgb(52 211 153 / 0.55);
 
   --animate-drift: drift 18s ease-in-out infinite alternate;
   --animate-flow: flow 1.6s linear infinite;
@@ -97,7 +97,7 @@
     text-wrap: balance;
   }
   ::selection {
-    background: rgb(59 130 246 / 0.35);
+    background: rgb(52 211 153 / 0.35);
     color: #fff;
   }
   :focus-visible {
@@ -167,7 +167,7 @@
     inset: 0;
     padding: 1px;
     border-radius: inherit;
-    background: rgb(59 130 246 / 0.45);
+    background: rgb(52 211 153 / 0.45);
     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;

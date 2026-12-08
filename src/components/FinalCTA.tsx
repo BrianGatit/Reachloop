@@ -35,7 +35,7 @@ export function FinalCTA() {
                     style={{ left: `${50 + 50 * Math.cos(rad)}%`, top: `${50 + 50 * Math.sin(rad)}%` }}
                   >
                     <span
-                      className={`flex h-10 w-10 animate-spin-slow items-center justify-center rounded-full ${solidHue[o.hue]} text-[0.68rem] font-semibold text-ink shadow-[0_0_0_4px_rgba(11,18,32,0.9),0_0_24px_rgba(59,130,246,0.35)]`}
+                      className={`flex h-10 w-10 animate-spin-slow items-center justify-center rounded-full ${solidHue[o.hue]} text-[0.68rem] font-semibold text-ink shadow-[0_0_0_4px_rgba(11,18,32,0.9),0_0_24px_rgba(52,211,153,0.35)]`}
                       style={{ animationDirection: 'reverse' }}
                     >
                       {o.ini}
@@ -48,7 +48,7 @@ export function FinalCTA() {
 
           <div className="relative mx-auto max-w-3xl text-center">
             <Reveal>
-              <LogoMark className="mx-auto h-14 w-14 drop-shadow-[0_0_30px_rgba(59,130,246,0.5)]" />
+              <LogoMark className="mx-auto h-14 w-14 drop-shadow-[0_0_30px_rgba(52,211,153,0.5)]" />
             </Reveal>
             <Reveal delay={0.05}>
               <h2 id="cta-title" className="mt-8 text-[clamp(2.4rem,6vw,4.6rem)] leading-[1.06] font-extrabold tracking-[-0.035em] text-balance">

@@ -156,7 +156,7 @@ export function EarlyAccessProvider({ children }: { children: ReactNode }) {
 
                   <button
                     type="submit"
-                    className="group mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-mint font-medium text-white transition hover:bg-blue-600"
+                    className="group mt-6 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-mint font-medium text-ink transition hover:bg-mint-soft"
                   >
                     {c.cta}
                     <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />

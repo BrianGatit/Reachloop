@@ -49,7 +49,7 @@ export function Hero() {
             {...fade(0.05)}
             className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white py-1.5 pr-4 pl-1.5 text-sm font-medium text-slate-700"
           >
-            <span className="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">New</span>
+            <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">New</span>
             For boutiques &amp; online sellers in Kenya
           </motion.p>
 
@@ -66,7 +66,7 @@ export function Hero() {
             </span>
             <span className="block">
               <Words text="Never let one" />
-              <motion.span variants={word} className="relative inline-block whitespace-nowrap text-blue-600">
+              <motion.span variants={word} className="relative inline-block whitespace-nowrap text-emerald-600">
                 go cold.
                 <svg
                   className="absolute -bottom-[0.24em] left-0 h-[0.22em] w-full overflow-visible"
@@ -77,7 +77,7 @@ export function Hero() {
                   <motion.path
                     d="M3 14 C 70 4, 150 4, 297 11"
                     fill="none"
-                    stroke="#3B82F6"
+                    stroke="#34D399"
                     strokeWidth="4"
                     strokeLinecap="round"
                     vectorEffect="non-scaling-stroke"
@@ -106,7 +106,7 @@ export function Hero() {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Button>
             <Button size="lg" variant="light" href="#how-it-works">
-              <PlayCircle className="h-4 w-4 text-blue-600" />
+              <PlayCircle className="h-4 w-4 text-emerald-600" />
               See how it works
             </Button>
           </motion.div>
@@ -115,7 +115,7 @@ export function Hero() {
           <motion.ul {...fade(0.9)} className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-500">
             {['Free plan to start', 'Early access is open', 'Set up in minutes'].map((t) => (
               <li key={t} className="flex items-center gap-1.5">
-                <Check className="h-4 w-4 text-blue-600" strokeWidth={2.5} />
+                <Check className="h-4 w-4 text-emerald-600" strokeWidth={2.5} />
                 {t}
               </li>
             ))}

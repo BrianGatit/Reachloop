@@ -64,11 +64,11 @@ export function HowItWorks() {
                     <Icon className="h-5 w-5" />
                   </motion.span>
                   <div className="lg:mt-6">
-                    <p className="font-display text-[0.72rem] font-semibold tracking-[0.14em] text-blue-600">STEP {s.no}</p>
+                    <p className="font-display text-[0.72rem] font-semibold tracking-[0.14em] text-emerald-600">STEP {s.no}</p>
                     <h3 className="mt-2 text-2xl font-bold tracking-[-0.025em] text-ink">{s.title}</h3>
                     <p className="mt-1.5 leading-relaxed text-slate-600">{s.body}</p>
                     <div className="mt-4 inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-left text-[0.78rem] font-medium text-slate-700">
-                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500" />
+                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
                       {s.artifact}
                     </div>
                   </div>

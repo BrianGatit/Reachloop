@@ -39,7 +39,7 @@ export function ProblemSection() {
                 transition={{ type: 'spring', stiffness: 300, damping: 22 }}
                 className="spotlight group surface-light h-full overflow-hidden rounded-3xl p-6 transition-shadow duration-300 hover:shadow-[0_24px_50px_-24px_rgba(15,23,42,0.35)]"
               >
-                <span className="font-serif text-5xl leading-none text-slate-300 italic transition-colors duration-300 group-hover:text-blue-500">
+                <span className="font-serif text-5xl leading-none text-slate-300 italic transition-colors duration-300 group-hover:text-emerald-500">
                   {p.no}
                 </span>
                 <div className="mt-6 h-[118px]">{createElement(vignettes[i])}</div>

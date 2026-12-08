@@ -1,10 +1,10 @@
 import type { LeadStatus } from '../../data/content'
 
 const styles: Record<LeadStatus, string> = {
-  New: 'bg-violet-400/10 text-violet-300 ring-violet-400/25',
+  New: 'bg-sky/10 text-sky ring-sky/25',
   'Follow-up due': 'bg-amber/10 text-amber ring-amber/25',
   Interested: 'bg-mint/10 text-mint ring-mint/30',
-  Converted: 'bg-mint text-white ring-mint',
+  Converted: 'bg-mint text-ink ring-mint',
 }
 
 export function StatusBadge({ status, className = '' }: { status: LeadStatus; className?: string }) {

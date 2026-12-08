@@ -19,12 +19,12 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-mint text-white shadow-[0_0_0_1px_rgba(59,130,246,0.4),0_8px_30px_-8px_rgba(59,130,246,0.6)] hover:-translate-y-0.5 hover:bg-blue-600 hover:shadow-[0_0_0_1px_rgba(147,197,253,0.6),0_14px_40px_-8px_rgba(59,130,246,0.75)]',
+    'bg-mint text-ink shadow-[0_0_0_1px_rgba(52,211,153,0.4),0_8px_30px_-8px_rgba(52,211,153,0.6)] hover:-translate-y-0.5 hover:bg-mint-soft hover:shadow-[0_0_0_1px_rgba(167,243,208,0.6),0_14px_40px_-8px_rgba(52,211,153,0.75)]',
   secondary:
     'border border-white/12 bg-white/[0.04] text-white backdrop-blur hover:-translate-y-0.5 hover:border-mint/40 hover:bg-white/[0.08]',
   ghost: 'text-muted hover:text-white',
   light:
-    'border border-slate-200 bg-white text-ink shadow-[0_1px_2px_rgba(15,23,42,0.06)] hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-[0_10px_24px_-12px_rgba(15,23,42,0.25)]',
+    'border border-slate-200 bg-white text-ink shadow-[0_1px_2px_rgba(15,23,42,0.06)] hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-[0_10px_24px_-12px_rgba(15,23,42,0.25)]',
   dark: 'bg-ink text-white shadow-[0_8px_24px_-10px_rgba(11,18,32,0.6)] hover:-translate-y-0.5 hover:bg-navy-3',
 }
 
