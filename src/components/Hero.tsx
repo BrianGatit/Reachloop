@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import type { Variants } from 'framer-motion'
-import { ArrowRight, Check, Heart, PlayCircle } from 'lucide-react'
+import { ArrowRight, PlayCircle } from 'lucide-react'
 import { useEarlyAccess } from '../hooks/useEarlyAccess'
 import { Button } from './ui/Button'
 
@@ -66,24 +66,47 @@ export function Hero() {
             </span>
             <span className="block">
               <Words text="Never let one" />
-              <motion.span variants={word} className="relative inline-block whitespace-nowrap text-emerald-600">
+              <motion.span variants={word} className="relative inline-block whitespace-nowrap font-black text-[#087A4B]">
                 go cold.
                 <svg
-                  className="absolute -bottom-[0.24em] left-0 h-[0.22em] w-full overflow-visible"
-                  viewBox="0 0 300 20"
+                  className="absolute -bottom-[0.28em] left-0 h-[0.28em] w-full overflow-visible"
+                  viewBox="0 0 300 24"
                   preserveAspectRatio="none"
                   aria-hidden="true"
                 >
                   <motion.path
-                    d="M3 14 C 70 4, 150 4, 297 11"
+                    d="M3 15 C 38 11, 74 16, 110 10 C 148 5, 188 12, 224 9 C 252 7, 278 11, 297 8"
                     fill="none"
-                    stroke="#34D399"
-                    strokeWidth="4"
+                    stroke="#087A4B"
+                    strokeWidth="5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    vectorEffect="non-scaling-stroke"
+                    initial={{ pathLength: 0 }}
+                    animate={{ pathLength: 1 }}
+                    transition={{ duration: 1.1, delay: 1, ease }}
+                  />
+                  <motion.path
+                    d="M18 19 C 67 15, 105 20, 151 15 C 198 11, 248 17, 282 13"
+                    fill="none"
+                    stroke="#087A4B"
+                    strokeWidth="2"
                     strokeLinecap="round"
                     vectorEffect="non-scaling-stroke"
                     initial={{ pathLength: 0 }}
                     animate={{ pathLength: 1 }}
-                    transition={{ duration: 1, delay: 1, ease }}
+                    transition={{ duration: 0.9, delay: 1.18, ease }}
+                  />
+                  <motion.path
+                    d="M92 8 C 121 6, 148 10, 176 7 M206 12 C 228 10, 245 12, 263 10"
+                    fill="none"
+                    stroke="#087A4B"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    vectorEffect="non-scaling-stroke"
+                    initial={{ pathLength: 0 }}
+                    animate={{ pathLength: 1 }}
+                    transition={{ duration: 0.7, delay: 1.28, ease }}
                   />
                 </svg>
               </motion.span>
@@ -110,27 +133,6 @@ export function Hero() {
               See how it works
             </Button>
           </motion.div>
-
-          {/* 5 · Reassurance, right where doubt appears */}
-          <motion.ul {...fade(0.9)} className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-500">
-            {['Free plan to start', 'Early access is open', 'Set up in minutes'].map((t) => (
-              <li key={t} className="flex items-center gap-1.5">
-                <Check className="h-4 w-4 text-emerald-600" strokeWidth={2.5} />
-                {t}
-              </li>
-            ))}
-          </motion.ul>
-
-          {/* 6 · The human touch */}
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 1.1 }}
-            className="mx-auto mt-14 flex w-fit items-center gap-2 border-t border-slate-200 pt-6 text-sm text-slate-500"
-          >
-            <Heart className="h-4 w-4 fill-rose-400 text-rose-400" />
-            Made in Nairobi for shop owners who sell on WhatsApp.
-          </motion.p>
         </div>
       </div>
     </section>

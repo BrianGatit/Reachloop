@@ -2,7 +2,6 @@ import { motion } from 'framer-motion'
 import { ArrowRight, CalendarClock, Globe, HeartHandshake, Magnet, Megaphone, RefreshCw, Send, Sparkles, Target } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { useEarlyAccess } from '../hooks/useEarlyAccess'
-import { useSpotlight } from '../hooks/useSpotlight'
 import { Avatar } from './ui/Avatar'
 import { Reveal } from './ui/Reveal'
 import { SectionCTA } from './ui/SectionCTA'
@@ -78,16 +77,12 @@ function FeatureCard({
   className?: string
   accent?: boolean
 }) {
-  const onMove = useSpotlight()
   return (
     <Reveal className={className}>
-      <motion.article
-        onMouseMove={onMove}
-        whileHover={{ y: -4 }}
-        transition={{ type: 'spring', stiffness: 300, damping: 24 }}
-        className={`spotlight group relative flex h-full flex-col overflow-hidden rounded-3xl p-6 sm:p-7 ${
-          accent ? 'ring-gradient bg-navy-2' : 'surface'
-        }`}
+      <div
+        className={`${
+          accent ? 'border border-mint/50 bg-navy-2' : 'surface'
+        } relative flex h-full flex-col overflow-hidden rounded-3xl p-6 sm:p-7`}
       >
         <div className="flex items-center gap-3">
           <span className={`flex h-9 w-9 items-center justify-center rounded-xl ${accent ? 'bg-mint text-ink' : 'bg-white/[0.06] text-mint'}`}>
@@ -99,7 +94,7 @@ function FeatureCard({
           </div>
         </div>
         <div className="mt-6 flex-1">{visual}</div>
-      </motion.article>
+      </div>
     </Reveal>
   )
 }

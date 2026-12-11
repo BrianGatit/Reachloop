@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion'
 import { Clock3, FileSpreadsheet, Mail, MessageCircleOff, ShoppingBag, UserMinus } from 'lucide-react'
 import { createElement } from 'react'
+
 import { problems } from '../data/content'
 import { useEarlyAccess } from '../hooks/useEarlyAccess'
-import { useSpotlight } from '../hooks/useSpotlight'
 import { Reveal } from './ui/Reveal'
 import { SectionCTA } from './ui/SectionCTA'
 import { Accent, SectionHeading } from './ui/SectionHeading'
@@ -11,7 +11,6 @@ import { WhatsAppIcon } from './ui/SocialIcons'
 
 export function ProblemSection() {
   const { open } = useEarlyAccess()
-  const onMove = useSpotlight()
 
   return (
     <section id="problem" className="section-light relative py-24 sm:py-32" aria-labelledby="problem-title">
@@ -34,12 +33,11 @@ export function ProblemSection() {
           {problems.map((p, i) => (
             <Reveal key={p.no} delay={i * 0.08} className={i % 2 === 1 ? 'sm:translate-y-10' : ''}>
               <motion.article
-                onMouseMove={onMove}
                 whileHover={{ y: -6 }}
                 transition={{ type: 'spring', stiffness: 300, damping: 22 }}
-                className="spotlight group surface-light h-full overflow-hidden rounded-3xl p-6 transition-shadow duration-300 hover:shadow-[0_24px_50px_-24px_rgba(15,23,42,0.35)]"
+                className="group surface-light h-full overflow-hidden rounded-3xl p-6 transition-shadow duration-300 hover:shadow-[0_24px_50px_-24px_rgba(15,23,42,0.35)]"
               >
-                <span className="font-serif text-5xl leading-none text-slate-300 italic transition-colors duration-300 group-hover:text-emerald-500">
+                <span className="font-display text-5xl leading-none font-light tracking-[-0.04em] text-slate-300 italic transition-colors duration-300 group-hover:text-emerald-500">
                   {p.no}
                 </span>
                 <div className="mt-6 h-[118px]">{createElement(vignettes[i])}</div>

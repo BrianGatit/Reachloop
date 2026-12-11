@@ -15,11 +15,13 @@ interface SectionHeadingProps {
 export function Eyebrow({ children, tone = 'dark' }: { children: ReactNode; tone?: Tone }) {
   return (
     <span
-      className={`inline-flex items-center gap-2 rounded-full px-3 py-1 font-display text-[0.72rem] font-semibold tracking-[0.14em] uppercase ${
-        tone === 'dark' ? 'bg-mint/10 text-mint-soft ring-1 ring-mint/20' : 'bg-emerald-50 text-emerald-700 ring-1 ring-emerald-600/15'
+      className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 font-display text-[0.68rem] font-bold tracking-[0.16em] uppercase ${
+        tone === 'dark'
+          ? 'border-mint/20 bg-mint/[0.06] text-mint-soft'
+          : 'border-emerald-600/15 bg-white text-emerald-700 shadow-[0_1px_2px_rgba(15,23,42,0.04)]'
       }`}
     >
-      <span className={`h-1.5 w-1.5 rounded-full ${tone === 'dark' ? 'bg-mint' : 'bg-emerald-500'}`} />
+      <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${tone === 'dark' ? 'bg-mint' : 'bg-emerald-500'}`} />
       {children}
     </span>
   )
